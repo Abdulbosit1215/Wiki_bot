@@ -1,6 +1,6 @@
 from aiogram.types import ReplyKeyboardMarkup, InlineKeyboardMarkup, KeyboardButton, InlineKeyboardButton
 
-tugma1 = InlineKeyboardButton('🇺🇿 Õzbek tili', callback_data="uz")
+tugma1 = InlineKeyboardButton('🇺🇿 O‘zbek tili', callback_data="uz")
 tugma2 = InlineKeyboardButton('🇷🇺 Русский язык', callback_data="ru")
 tugma3 = InlineKeyboardButton('🇺🇸 English', callback_data="eng")
 
@@ -27,84 +27,3 @@ tel = KeyboardButton(text='Отправить номер телефона', requ
 lok = KeyboardButton(text='Отправить местоположение', request_location=True)
 men = KeyboardButton(text='Изменить язык')
 Natija_ru = ReplyKeyboardMarkup(resize_keyboard=True, one_time_keyboard=True).add(tel, lok).row(men)
-
-
-
-
-
-if __name__=="__main__"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
